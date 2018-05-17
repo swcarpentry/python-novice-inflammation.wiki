@@ -1,6 +1,4 @@
 # [Programming with Python](..)
 
-Welcome to our wiki page.
-
-## Pull Requests
-* [Rebasing Pull Request](../Rebasing-a-PR)
+#### Pull Requests
+* [Rebasing a PR](Rebasing-a-PR)
