@@ -8,10 +8,10 @@ git pull https://github.com/swcarpentry/python-novice-inflammation
 
 2. **Rebase the branch you used to create your Pull Request**
 ```sh
-git rebase gh-pages <mybranch>
+git rebase gh-pages your-branch
 ```
 
 3. **Push your changes to your fork**
 ```sh
-git push --force <your-fork>
+git push --force your-fork
 ```
