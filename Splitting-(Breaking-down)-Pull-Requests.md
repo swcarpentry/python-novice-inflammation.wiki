@@ -10,7 +10,7 @@ git reset --soft $(git merge-base gh-pages your-PR-branch
 git checkout -b new-branch1 gh-pages
 ```
 
-3. **(Optional | Advanced)** If you need to_unstage_ some of the changes from the files you modified, do so with `reset -p`. If you need to _stage_ (add to the "Staging area") some of the changes, do so with `add -p`
+3. **(Optional | Advanced)** If you need to _unstage_ some of the changes from the files you modified, do so with `reset -p`. If you need to _stage_ (add to the "Staging area") some of the changes, do so with `add -p`
 ```sh
 git reset -p HEAD some-file.ext 
 # or
