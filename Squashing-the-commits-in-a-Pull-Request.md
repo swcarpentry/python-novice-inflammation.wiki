@@ -9,7 +9,7 @@ git checkout your-PR-branch
 ```sh
 git pull your-fork your-PR-branch
 ```
-If changes made by maintainers were complex, fetch your remote first and the do a hard-reset:
+If changes made by maintainers were complex, fetch your remote first and then do a hard-reset:
 
 ```sh
 git fetch your-remote
