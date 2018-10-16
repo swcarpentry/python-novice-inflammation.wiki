@@ -18,7 +18,7 @@ If you encounter conflicts, resolve them and continue the rebase:
 git add file-with-resolved-conflict.ext
 git rebase --continue
 ```
-If conflicts seem to be too difficult, abort and ask maintainers to rebase the branch for you. To abort the rebase:
+If conflicts seem to be too difficult, abort the rebase and ask maintainers to rebase the branch for you. To abort the rebase:
 ```sh
 git rebase --abort
 ```
