@@ -2,7 +2,7 @@ Sometimes maintainers will ask you to break your Pull Request (PR) into smaller 
 
 1. Do a soft-reset to the beginning of the branch you used for submitting the original Pull Request (`your-PR-branch`):
 ```sh
-git reset --soft $(git merge-base gh-pages your-PR-branch
+git reset --soft $(git merge-base gh-pages your-PR-branch)
 ```
 
 2. Create a new branch for a (smaller) pull request:
