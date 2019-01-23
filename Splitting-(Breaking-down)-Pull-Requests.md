@@ -28,3 +28,5 @@ Sometimes maintainers will ask you to break your Pull Request (PR) into smaller 
    git rebase gh-pages new-branch3
    ```
    **Do not** rebase the first branch (called `new-branch1` in these notes).
+7. Submit Pull Requests using `new-branch1`, `new-branch2`, ... branches.
+8. Close your original Pull Request created using your `your-PR-branch` branch
