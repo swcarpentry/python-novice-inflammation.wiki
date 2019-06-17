@@ -10,10 +10,11 @@ git branch my-changes
 ```sh
 git fetch https://github.com/swcarpentry/python-novice-inflammation
 git reset --hard FETCH_HEAD
+git push --force your-fork gh-pages
 ```
 
 3. **Push `my-changes` branch to your fork**
 ```
 git checkout my-changes
-git push your-fork
+git push your-fork my-changes
 ```
