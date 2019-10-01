@@ -8,22 +8,30 @@ $ cd /path/to/python-novice-inflammation
 2. Make sure you have our repository and your personal fork as remotes:
 ```bash
 $ git remote -v
-your-fork	https://github.com/your-GitHub-username/python-novice-inflammation.git (fetch)
-your-fork	https://github.com/your-GitHub-username/python-novice-inflammation.git (push)
+your-GitHub-username	https://github.com/your-GitHub-username/python-novice-inflammation.git (fetch)
+your-GitHub-username	https://github.com/your-GitHub-username/python-novice-inflammation.git (push)
 origin	https://github.com/swcarpentry/python-novice-inflammation.git (fetch)
 origin	https://github.com/swcarpentry/python-novice-inflammation.git (push)
+```
+If you don't see `your-GitHub-username` repository above, add it with:
+```bash
+$ git remote add your-GitHub-username https://github.com/your-GitHub-username/python-novice-inflammation.git
+$ git fetch --all
 ```
 2. Make sure you are on the `gh-pages` branch
 ```sh
 $ git checkout -f gh-pages
 ```
-3. Download (pull) the latest changes from the our repository:
+3. Make sure you have the latest version of the lesson
+```sh
+$ git reset --hard origin/master
+```
+4. Download (pull) the latest changes from the our repository:
 ```sh
 $ git pull origin
 ```
-4. Upload (push) these changes to your fork:
+5. Upload (push) these changes to your fork:
 ```sh
-$ git push your-fork
+$ git push your-GitHub-username
 ```
-
-Now, you're all set for  submitting a Pull Request!
+6. Head on over to <https://github.com/swcarpentry/python-novice-inflammation> and submit your Pull Request today!
