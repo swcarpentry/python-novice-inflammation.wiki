@@ -1,5 +1,5 @@
 Before you submit a Pull Request, you have to update your fork of our repository on GitHub.
-To do that, please follow the steps below. Please replace all occurrences of `your-GitHub-username` with your actual GitHub username.
+To do that, please follow the steps below. When doing so, please replace all occurrences of `your-GitHub-username` with your actual GitHub username.
 
 1. Navigate to the directory with our repository:
 ```sh
