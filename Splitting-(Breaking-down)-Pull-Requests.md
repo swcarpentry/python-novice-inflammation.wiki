@@ -20,13 +20,9 @@ Sometimes maintainers will ask you to break your Pull Request (PR) into smaller 
 4. Commit a subset of files for a (smaller) pull request:
    ```sh
    git commit -m "Message" some-file.ext some-other-file-if-needed.ext
+   # or
+   git commit -p -m "Message" file.ext
    ```
-5. Repeat steps 2 through 4 using different branch names and files.
-6. Rebase branches created in step 5 on top of the `gh-pages` branch:
-   ```sh
-   git rebase gh-pages new-branch2
-   git rebase gh-pages new-branch3
-   ```
-   **Do not** rebase the first branch (called `new-branch1` in these notes).
+5. Repeat steps 2 through 4 using different branch names (`new-branch2`, ...) and files.
 7. Submit Pull Requests using `new-branch1`, `new-branch2`, ... branches.
 8. Close your original Pull Request created using your `your-PR-branch` branch
