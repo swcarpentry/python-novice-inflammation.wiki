@@ -24,7 +24,7 @@ $ git checkout -f gh-pages
 ```
 3. Make sure you have the latest version of the lesson
 ```sh
-$ git reset --hard origin/master
+$ git reset --hard origin/gh-pages
 ```
 4. Download (pull) the latest changes from the our repository:
 ```sh
