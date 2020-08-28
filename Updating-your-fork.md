@@ -18,20 +18,20 @@ If you don't see `your-GitHub-username` repository above, add it with:
 $ git remote add your-GitHub-username https://github.com/your-GitHub-username/python-novice-inflammation.git
 $ git fetch --all
 ```
-2. Make sure you are on the `gh-pages` branch
+2. Switch to the `gh-pages` branch
 ```sh
 $ git checkout -f gh-pages
 ```
-3. Make sure you have the latest version of the lesson
+3. Get the latest version of the lesson
 ```sh
 $ git reset --hard origin/gh-pages
 ```
 4. Download (pull) the latest changes from the our repository:
 ```sh
-$ git pull origin
+$ git pull origin gh-pages
 ```
 5. Upload (push) these changes to your fork:
 ```sh
-$ git push your-GitHub-username
+$ git push your-GitHub-username gh-pages
 ```
-6. Head on over to <https://github.com/swcarpentry/python-novice-inflammation> and submit your Pull Request today!
+6. Head on over to <https://github.com/swcarpentry/python-novice-inflammation> and submit your Pull Request!
